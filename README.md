@@ -29,9 +29,8 @@
 ## Estadísticas de GitHub
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=deymarFlores&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1b2a&amp;title_color=22d3ee&amp;icon_color=34d399&amp;text_color=9fb3c8&amp;ring_color=22d3ee&amp;locale=es&amp;custom_title=Estadísticas%20de%20Deymar" alt="Estadísticas de GitHub"/>
-
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deymarFlores&amp;layout=compact&amp;hide_border=true&amp;bg_color=0d1b2a&amp;title_color=22d3ee&amp;text_color=9fb3c8&amp;locale=es&amp;custom_title=Lenguajes%20más%20utilizados" alt="Lenguajes más utilizados"/>
+  <img height="175" src="./profile/stats.svg" alt="Estadísticas de GitHub"/>
+  <img height="175" src="./profile/top-langs.svg" alt="Lenguajes más utilizados"/>
 </p>
 
 ---
