@@ -76,11 +76,11 @@
 ## Actividad y contribuciones
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=deymarFlores&amp;hide_border=true&amp;background=0d1b2a&amp;ring=22d3ee&amp;fire=34d399&amp;currStreakLabel=22d3ee&amp;sideLabels=9fb3c8&amp;dates=5b7a91&amp;currStreakNum=e6f1ff&amp;sideNums=e6f1ff&amp;locale=es" alt="Racha de contribuciones"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=deymarFlores&amp;bg_color=0d1b2a&amp;color=9fb3c8&amp;line=22d3ee&amp;point=34d399&amp;area=true&amp;area_color=22d3ee&amp;hide_border=true&amp;custom_title=Actividad%20de%20contribuciones" alt="Gráfico de actividad" width="100%"/>
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=deymarFlores&amp;bg_color=0d1b2a&amp;color=9fb3c8&amp;line=22d3ee&amp;point=34d399&amp;area=true&amp;area_color=22d3ee&amp;hide_border=true&amp;custom_title=Actividad%20de%20contribuciones"
+    alt="Gráfico de actividad de GitHub"
+    width="100%"
+  />
 </p>
 
 ---
